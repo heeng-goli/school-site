@@ -40,7 +40,7 @@ export const CampusNoticesSection: React.FC = () => {
       {/* Campus Life Section */}
       <section id="campus-life" className="relative py-20 lg:py-28 bg-white border-y border-[#E6DFEE] overflow-hidden">
         <img
-          src="/illustrations/sticker-pen.png"
+          src="./illustrations/sticker-pen.png"
           alt=""
           aria-hidden="true"
           className="gsap-parallax pointer-events-none hidden xl:block absolute top-14 left-6 w-8 sticker-soft -rotate-12 opacity-75"
@@ -82,7 +82,7 @@ export const CampusNoticesSection: React.FC = () => {
             <div className="lg:col-span-6 gsap-reveal">
               <div className="rounded-[36px] bg-[#F8F5FC] border border-[#E6DFEE] p-4 sm:p-6 shadow-sm">
                 <img
-                  src="/illustrations/campus-life.jpg"
+                  src="./illustrations/campus-life.jpg"
                   alt="Cartoon children painting, playing music, and reading books under a blooming tree"
                   className="w-full h-auto object-contain illustration-blend"
                 />

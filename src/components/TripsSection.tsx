@@ -107,12 +107,12 @@ export const TripsSection: React.FC = () => {
           <div className="lg:col-span-6 relative gsap-reveal">
             <div className="relative flex justify-center">
               <img
-                src="/illustrations/trips-bus.png"
+                src="./illustrations/trips-bus.png"
                 alt="Cheerful saffron school bus with students heading toward mountains and heritage monument"
                 className="w-full max-w-lg h-auto object-contain sticker-shadow hero-float select-none"
               />
               <img
-                src="/illustrations/sticker-backpack.png"
+                src="./illustrations/sticker-backpack.png"
                 alt=""
                 aria-hidden="true"
                 className="gsap-parallax hidden sm:block absolute -bottom-2 -right-2 w-20 sticker-shadow rotate-12"

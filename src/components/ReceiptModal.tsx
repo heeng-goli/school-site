@@ -48,7 +48,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({ payment, onClose }) 
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-2xl bg-white border border-[#E6DFEE] p-1 flex items-center justify-center shrink-0">
                 <img
-                  src="/logo.png"
+                  src="./logo.png"
                   alt="Bloom Field Public School logo"
                   className="w-full h-full object-contain"
                 />

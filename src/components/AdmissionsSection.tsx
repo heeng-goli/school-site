@@ -60,14 +60,14 @@ export const AdmissionsSection: React.FC = () => {
     >
       {/* Parallax subtle stationery cutouts */}
       <img
-        src="/illustrations/sticker-ruler.png"
+        src="./illustrations/sticker-ruler.png"
         alt=""
         aria-hidden="true"
         className="gsap-parallax pointer-events-none hidden xl:block absolute top-14 right-8 w-10 sticker-soft rotate-12 opacity-80"
         data-speed="-40"
       />
       <img
-        src="/illustrations/sticker-round-sharpener.png"
+        src="./illustrations/sticker-round-sharpener.png"
         alt=""
         aria-hidden="true"
         className="gsap-parallax pointer-events-none hidden xl:block bottom-10 left-8 w-16 sticker-soft -rotate-6 opacity-85"
@@ -95,7 +95,7 @@ export const AdmissionsSection: React.FC = () => {
             {/* Uploaded transparent student reading cutout */}
             <div className="relative flex justify-center py-2">
               <img
-                src="/illustrations/student-reading-stack.png"
+                src="./illustrations/student-reading-stack.png"
                 alt="Student reading happily atop a tall stack of green books"
                 className="w-60 sm:w-72 h-auto object-contain sticker-shadow animate-bob-slow select-none"
               />

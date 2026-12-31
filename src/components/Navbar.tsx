@@ -80,7 +80,7 @@ export const Navbar: React.FC = () => {
           >
             <div className="w-11 h-11 xl:w-12 xl:h-12 rounded-2xl bg-[#F8F5FC] border border-[#E6DFEE] p-1 flex items-center justify-center shadow-sm group-hover:scale-105 group-hover:rotate-2 transition-transform duration-300 shrink-0">
               <img
-                src="/logo.png"
+                src="./logo.png"
                 alt="Bloom Field Public School logo"
                 className="w-full h-full object-contain"
               />

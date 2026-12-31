@@ -34,21 +34,21 @@ export const HeroSection: React.FC = () => {
 
       {/* Subtle Parallax Stationery Stickers on Hero Corners */}
       <img
-        src="/illustrations/sticker-pencil-diag.png"
+        src="./illustrations/sticker-pencil-diag.png"
         alt=""
         aria-hidden="true"
         className="hero-sticker gsap-parallax pointer-events-none hidden lg:block absolute top-10 left-8 w-20 sticker-soft -rotate-12 opacity-90"
         data-speed="-35"
       />
       <img
-        src="/illustrations/sticker-eraser.png"
+        src="./illustrations/sticker-eraser.png"
         alt=""
         aria-hidden="true"
         className="hero-sticker gsap-parallax pointer-events-none hidden lg:block absolute bottom-44 left-12 w-16 sticker-soft rotate-6 opacity-90"
         data-speed="28"
       />
       <img
-        src="/illustrations/sticker-scissors.png"
+        src="./illustrations/sticker-scissors.png"
         alt=""
         aria-hidden="true"
         className="hero-sticker gsap-parallax pointer-events-none hidden xl:block absolute top-12 right-12 w-16 sticker-soft rotate-12 opacity-85"
@@ -129,21 +129,21 @@ export const HeroSection: React.FC = () => {
               <div className="relative rounded-[44px] bg-gradient-to-br from-[#F7EDF4] via-[#EEF1FC] to-[#E6F8F1] p-6 sm:p-10 border border-[#E6DFEE] shadow-[0_28px_70px_-30px_rgba(91,14,66,0.28)]">
                 {/* Main uploaded transparent cutout: Isometric Academics Growth */}
                 <img
-                  src="/illustrations/growth-academics-iso.png"
+                  src="./illustrations/growth-academics-iso.png"
                   alt="Isometric open book with growth chart, graduation cap, pencil, plant sprout, and scroll"
                   className="relative z-10 w-full h-auto object-contain sticker-shadow hero-float select-none"
                 />
 
                 {/* Cute Backpack sticker peeking bottom-left */}
                 <img
-                  src="/illustrations/sticker-backpack.png"
+                  src="./illustrations/sticker-backpack.png"
                   alt="School backpack illustration"
                   className="hero-chip absolute -bottom-7 -left-4 sm:-left-8 w-20 sm:w-28 z-20 sticker-shadow animate-bob-slow select-none"
                 />
 
                 {/* Cute Notebook sticker peeking top-right */}
                 <img
-                  src="/illustrations/sticker-notebook.png"
+                  src="./illustrations/sticker-notebook.png"
                   alt="School notebook illustration"
                   className="hero-chip absolute -top-6 -right-3 sm:-right-7 w-16 sm:w-24 z-20 sticker-shadow rotate-6 select-none"
                 />

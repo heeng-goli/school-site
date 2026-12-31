@@ -82,7 +82,7 @@ export const AboutAcademicsSection: React.FC = () => {
                 <div className="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-[#FEF6E0]" />
                 <div className="absolute -bottom-8 -left-8 w-28 h-28 rounded-full bg-[#F7EDF4]" />
                 <img
-                  src="/illustrations/owl-mascot.jpg"
+                  src="./illustrations/owl-mascot.jpg"
                   alt="Wise cartoon owl mascot holding a green sprout on a stack of books"
                   className="relative z-10 w-full max-w-xs mx-auto h-auto object-contain illustration-blend"
                 />
@@ -201,7 +201,7 @@ export const AboutAcademicsSection: React.FC = () => {
               <div className="lg:col-span-6">
                 <div className="rounded-[28px] bg-[#F8F5FC] border border-[#E6DFEE] p-4 sm:p-6">
                   <img
-                    src="/illustrations/teacher-academics.jpg"
+                    src="./illustrations/teacher-academics.jpg"
                     alt="Cartoon teacher guiding two smiling school children around a science experiment and notebook"
                     className="w-full h-auto object-contain illustration-blend"
                   />

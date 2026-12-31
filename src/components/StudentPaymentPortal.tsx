@@ -133,7 +133,7 @@ export const StudentPaymentPortal: React.FC = () => {
           <div className="lg:col-span-5 space-y-6 gsap-reveal">
             <div className="bg-white border border-[#E6DFEE] rounded-[32px] p-5 sm:p-6 shadow-[0_12px_36px_-22px_rgba(20,61,50,0.2)]">
               <img
-                src="/illustrations/online-fee-payment.jpg"
+                src="./illustrations/online-fee-payment.jpg"
                 alt="Happy parent and cartoon student completing online fee payment on a tablet"
                 className="w-full h-auto object-contain illustration-blend"
               />
