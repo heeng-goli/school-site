@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand Palette — harmonized with Bloom Field Public School logo */
+  --color-plum: #5B0E42;
+  --color-plum-dark: #3D082C;
+  --color-plum-light: #7E1B5D;
+  --color-plum-soft: #F7EDF4;
+
+  --color-indigo-brand: #3B4FC4;
+  --color-indigo-soft: #EEF1FC;
+
+  --color-saffron: #F59E0B;
+  --color-saffron-soft: #FEF6E0;
+
+  --color-mint: #10B981;
+  --color-mint-soft: #E6F8F1;
+
+  --color-canvas: #FFFFFF;
+  --color-surface: #F8F5FC;
+  --color-surface-alt: #F1ECF7;
+  --color-border-soft: #E6DFEE;
+  --color-ink: #1B1124;
+  --color-ink-muted: #5A5266;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Crisp airy lavender-dot texture */
+.modern-grid {
+  background-image: radial-gradient(rgba(91, 14, 66, 0.08) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Drop shadow for transparent cutout PNG stickers */
+.sticker-shadow {
+  filter: drop-shadow(0 16px 24px rgba(59, 14, 66, 0.16));
+}
+
+.sticker-soft {
+  filter: drop-shadow(0 10px 16px rgba(59, 79, 196, 0.14));
+}
+
+/* Clean seamless blending for remaining JPG illustrations on light surface */
+.illustration-blend {
+  mix-blend-mode: multiply;
+  filter: brightness(1.04) contrast(1.04);
+}
+
+/* Top announcement marquee */
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 34s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle glossy gradient text */
+.text-gradient-brand {
+  background: linear-gradient(120deg, #5B0E42 0%, #8C1D68 45%, #3B4FC4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle floating keyframes for badges/decorations */
+@keyframes gentle-bob {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-9px) rotate(2deg); }
+}
+
+.animate-bob-slow {
+  animation: gentle-bob 4.8s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F5FC;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9BBD6;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5B0E42;
+}
+
+/* Print styling for Fee Receipts */
+@media print {
+  body * { visibility: hidden; }
+  #printable-receipt,
+  #printable-receipt * { visibility: visible; }
+  #printable-receipt {
+    position: fixed;
+    inset: 0;
+    background: white;
+    padding: 32px;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker, .animate-bob-slow { animation: none; }
+}
